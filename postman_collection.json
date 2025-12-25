@@ -1,0 +1,390 @@
+{
+	"info": {
+		"_postman_id": "f8d63c00-477f-4c3b-a7ee-0fdaae0e9818",
+		"name": "AI Social Media Manager API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48108478",
+		"_collection_link": "https://piyushchadha77-8727127.postman.co/workspace/PIYUSH-CHADHA's-Workspace~9a9cdb27-206e-4b67-8ed7-bbd2caab1af1/collection/48108478-f8d63c00-477f-4c3b-a7ee-0fdaae0e9818?action=share&source=collection_link&creator=48108478"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"business_name\": \"Grand Palace Hotel\",\r\n  \"business_description\": \"hotel\",\r\n  \"tone\": \"professional\",\r\n  \"post_type\": \"tip\",\r\n  \"frequency\": 3\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000"
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "generate-content/hotel/tip/professional",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"business_name\": \"Grand Palace Hotel\",\r\n  \"business_description\": \"hotel\",\r\n  \"tone\": \"professional\",\r\n  \"post_type\": \"tip\",\r\n  \"frequency\": 3\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/generate-content",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"generate-content"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "generate-content/cafe/witty/promo",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"business_name\": \"Brew Bliss Cafe\",\r\n  \"business_description\": \"cafe\",\r\n  \"tone\": \"witty\",\r\n  \"post_type\": \"promo\",\r\n  \"frequency\": 3\r\n}\r\n\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/generate-content",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"generate-content"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "generate-content/homestay/update/friendly",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"business_name\": \"Hill View Homestay\",\r\n  \"business_description\": \"homestay\",\r\n  \"tone\": \"friendly\",\r\n  \"post_type\": \"update\",\r\n  \"frequency\": 3\r\n}\r\n\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/generate-content",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"generate-content"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "weekly-plan",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "\r\n\r\n{\r\n  \"preferred_days\": [\"Monday\", \"Wednesday\", \"Friday\"]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/weekly-plan",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"weekly-plan"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "facebook/connect",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "\r\n\r\n{\r\n  \"preferred_days\": [\"Monday\", \"Wednesday\", \"Friday\"]\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/facebook/connect",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"facebook",
+						"connect"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get/posts",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/posts",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"posts"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.0.1 Python/3.13.6"
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 25 Dec 2025 18:39:12 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "485"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"posts\": [\n        {\n            \"business_description\": \"homestay\",\n            \"business_name\": \"Hill View Homestay\",\n            \"caption\": \"Hill View Homestay now open for guests.\",\n            \"post_type\": \"update\",\n            \"tone\": \"friendly\"\n        },\n        {\n            \"business_description\": \"homestay\",\n            \"business_name\": \"Hill View Homestay\",\n            \"caption\": \"Seasonal offers available.\",\n            \"post_type\": \"update\",\n            \"tone\": \"friendly\"\n        },\n        {\n            \"business_description\": \"homestay\",\n            \"business_name\": \"Hill View Homestay\",\n            \"caption\": \"Bookings open now.\",\n            \"post_type\": \"update\",\n            \"tone\": \"friendly\"\n        }\n    ],\n    \"success\": true\n}"
+				}
+			]
+		},
+		{
+			"name": "put/posts",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"caption\":\"Hill Views Homestay now open for guests\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/posts/0",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"posts",
+								"0"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.0.1 Python/3.13.6"
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 25 Dec 2025 18:51:26 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "17"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true\n}"
+				}
+			]
+		},
+		{
+			"name": "delete/posts",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/posts/0",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"posts",
+						"0"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/posts/0",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"posts",
+								"0"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Server",
+							"value": "Werkzeug/3.0.1 Python/3.13.6"
+						},
+						{
+							"key": "Date",
+							"value": "Thu, 25 Dec 2025 18:52:52 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Content-Length",
+							"value": "17"
+						},
+						{
+							"key": "Connection",
+							"value": "close"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true\n}"
+				}
+			]
+		}
+	]
+}
